@@ -1,1 +1,0 @@
-[ISSUES 작성법](https://github.com/player-geun/nufit/wiki/Issue-%EC%9E%91%EC%84%B1-%EA%B0%80%EC%9D%B4%EB%93%9C)
