@@ -2,6 +2,5 @@
  <u1>
   <li><a href = "https://github.com/player-geun/nufit/wiki/Issue-%EC%9E%91%EC%84%B1-%EA%B0%80%EC%9D%B4%EB%93%9C"> Issue 작성 가이드 </a></li>
   <li><a href = "https://github.com/player-geun/nufit/wiki/PR-%EC%9E%91%EC%84%B1-%EA%B0%80%EC%9D%B4%EB%93%9C"> PR 작성 가이드 </a></li>
-  <li><a href = "https://github.com/player-geun/nufit/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98
-"> 백엔드 코드 컨벤션 </a></li>
+  <li><a href = "https://github.com/player-geun/nufit/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98"> 백엔드 코드 컨벤션 </a></li>
  </ul>
