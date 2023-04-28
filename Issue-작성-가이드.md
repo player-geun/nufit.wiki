@@ -9,8 +9,7 @@
 ## 본문
 
 ### 기능
-<pre>
-<code>
+``` markdown
 ---
 name: Feature Template
 about: 구현할 기능을 이슈에 등록한다.
@@ -30,12 +29,10 @@ assignees: ''
 ## 📄 참고 사항
 
 ## ⏰ 예상 소요 기간
-</code>
-</pre>
+```
 
 ### 버그
-<pre>
-<code>
+``` markdown
 ---
 name: Bug Template
 about: 버그를 이슈에 등록한다.
@@ -54,5 +51,4 @@ assignees: ''
 ## 📸 스크린샷
 
 ## 📄 참고 사항
-</code>
-</pre>
+```
